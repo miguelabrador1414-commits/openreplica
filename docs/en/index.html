@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenReplica - Rebuild any app with opencode</title>
+  <meta name="description" content="Eleven opencode skills that rebuild an app's functionality clean-room, score parity, and launch it under your own brand. Deterministic CLI, quality gates, MIT.">
+  <meta property="og:title" content="OpenReplica - Rebuild any app with opencode">
+  <meta property="og:description" content="11 gated skills to rebuild functionality clean-room and launch your own brand. MIT.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../assets/social-preview.png">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./"><span>OpenReplica</span></a>
+      <nav>
+        <a href="https://github.com/miguelabrador1414-commits/openreplica">GitHub</a>
+        <a href="https://github.com/miguelabrador1414-commits/openreplica/releases/tag/v1.0.0">Release</a>
+        <a href="https://github.com/miguelabrador1414-commits/openreplica/blob/main/README.md">Docs</a>
+        <a href="../">ES</a>
+      </nav>
+    </header>
+
+    <section class="hero" style="border-top:none">
+      <h1>Rebuild <span>any app</span>,<br>launch it as your own.</h1>
+      <p class="lead">Eleven <a href="https://opencode.ai">opencode</a> skills with quality gates carry the whole workflow: reverse-engineer the target, rebuild it clean-room, test it, score parity, rebrand and ship. Free and MIT.</p>
+
+      <div class="badges">
+        <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT">
+        <img src="https://img.shields.io/badge/python-3.8%2B-blue.svg" alt="Python 3.8+">
+        <img src="https://img.shields.io/badge/opencode-native-667eea.svg" alt="opencode native">
+        <img src="https://img.shields.io/github/v/release/miguelabrador1414-commits/openreplica" alt="release">
+      </div>
+
+      <div class="install">
+        <div class="bar"><span>One-line install</span><button id="copy">copy</button></div>
+        <pre id="cmd">curl -fsSL https://raw.githubusercontent.com/miguelabrador1414-commits/openreplica/main/scripts/get.sh | sh -s -- --global</pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>The 11-phase workflow</h2>
+      <p class="sub">Every phase writes evidence into <code>replica/</code> and must pass a gate before you advance.</p>
+      <div class="flow">
+        <span>recon</span><span>architect</span><span>design</span><span>build</span>
+        <span>backend</span><span>test</span><span>diff</span><span>entrepreneur</span>
+        <span>brand</span><span>launch</span><span>deploy</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Why it is different</h2>
+      <div class="grid">
+        <div class="card"><h3>Clean room</h3><p>Rebuilds features and flows. Never copies source code, logos, copy or private APIs.</p></div>
+        <div class="card"><h3>Real gates</h3><p><code>replica gate</code> checks files and values, not your confidence. If something is missing, it says what to fix.</p></div>
+        <div class="card"><h3>Dependency-free CLI</h3><p>Python 3.8+ standard library only. No API keys required by the pack.</p></div>
+        <div class="card"><h3>Offline by default</h3><p>Capture downloads nothing. Playwright is optional and installed by you.</p></div>
+        <div class="card"><h3>Rebrand before launch</h3><p>New name, palette, logo and words. The sweep blocks leftovers from the original.</p></div>
+        <div class="card"><h3>Bilingual</h3><p>Docs in English and Spanish, with guides under <code>docs/es/</code>.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Get started</h2>
+      <div class="steps">
+        <div class="step"><div>Install and check: <code>replica doctor</code></div></div>
+        <div class="step"><div>In your project: <code>replica init</code> then <code>opencode</code></div></div>
+        <div class="step"><div>Run the phases in order: <code>/replica-recon</code> through <code>/replica-deploy</code></div></div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap" style="padding:0">
+        <span>MIT. Fork of The Replica skill by Jake Schincariol.</span>
+        <span><a href="https://github.com/miguelabrador1414-commits/openreplica">github.com/miguelabrador1414-commits/openreplica</a></span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('copy').addEventListener('click', function () {
+      var text = document.getElementById('cmd').textContent;
+      navigator.clipboard.writeText(text).then(function () {
+        var b = document.getElementById('copy');
+        b.textContent = 'copied';
+        setTimeout(function () { b.textContent = 'copy'; }, 1500);
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenReplica - Reconstruye cualquier app con opencode</title>
+  <meta name="description" content="Once skills de opencode para reconstruir la funcionalidad de una app con copia limpia, medir la paridad y lanzarla con tu propia marca. CLI determinista, puertas de calidad, MIT.">
+  <meta property="og:title" content="OpenReplica - Reconstruye cualquier app con opencode">
+  <meta property="og:description" content="11 skills con puertas de calidad para reconstruir funcionalidad clean-room y lanzar tu propia marca. MIT.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/social-preview.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./"><span>OpenReplica</span></a>
+      <nav>
+        <a href="https://github.com/miguelabrador1414-commits/openreplica">GitHub</a>
+        <a href="https://github.com/miguelabrador1414-commits/openreplica/releases/tag/v1.0.0">Release</a>
+        <a href="https://github.com/miguelabrador1414-commits/openreplica/blob/main/README.es.md">Docs</a>
+        <a href="en/">EN</a>
+      </nav>
+    </header>
+
+    <section class="hero" style="border-top:none">
+      <h1>Reconstruye <span>cualquier app</span>,<br>lánzala con tu marca.</h1>
+      <p class="lead">Once skills de <a href="https://opencode.ai">opencode</a> con puertas de calidad llevan todo el flujo: análisis inverso del objetivo, reconstrucción clean-room, prueba, paridad, marca y despliegue. Gratis y MIT.</p>
+
+      <div class="badges">
+        <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT">
+        <img src="https://img.shields.io/badge/python-3.8%2B-blue.svg" alt="Python 3.8+">
+        <img src="https://img.shields.io/badge/opencode-native-667eea.svg" alt="opencode native">
+        <img src="https://img.shields.io/github/v/release/miguelabrador1414-commits/openreplica" alt="release">
+      </div>
+
+      <div class="install">
+        <div class="bar"><span>Instalación en una línea</span><button id="copy">copiar</button></div>
+        <pre id="cmd">curl -fsSL https://raw.githubusercontent.com/miguelabrador1414-commits/openreplica/main/scripts/get.sh | sh -s -- --global</pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>El flujo de 11 fases</h2>
+      <p class="sub">Cada fase deja evidencia en <code>replica/</code> y debe pasar una compuerta antes de avanzar.</p>
+      <div class="flow">
+        <span>recon</span><span>architect</span><span>design</span><span>build</span>
+        <span>backend</span><span>test</span><span>diff</span><span>entrepreneur</span>
+        <span>brand</span><span>launch</span><span>deploy</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Por qué es distinto</h2>
+      <div class="grid">
+        <div class="card"><h3>Copia limpia</h3><p>Reconstruye funciones y flujos. Nunca copia código fuente, logos, textos ni APIs privadas.</p></div>
+        <div class="card"><h3>Puertas reales</h3><p><code>replica gate</code> valida archivos y valores, no tu confianza. Si falta algo, te dice qué corregir.</p></div>
+        <div class="card"><h3>CLI sin dependencias</h3><p>Solo librería estándar de Python 3.8+. Sin API keys para el pack.</p></div>
+        <div class="card"><h3>Offline por defecto</h3><p>La captura no descarga nada. Playwright es opcional y lo instalas tú.</p></div>
+        <div class="card"><h3>Marca antes de lanzar</h3><p>Nombre, paleta, logo y textos nuevos. El barrido bloquea restos del original.</p></div>
+        <div class="card"><h3>Bilingüe</h3><p>Documentación en inglés y español, con guías en <code>docs/es/</code>.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Cómo empezar</h2>
+      <div class="steps">
+        <div class="step"><div>Instala y comprueba: <code>replica doctor</code></div></div>
+        <div class="step"><div>En tu proyecto: <code>replica init</code> y luego <code>opencode</code></div></div>
+        <div class="step"><div>Corre las fases en orden: <code>/replica-recon</code> hasta <code>/replica-deploy</code></div></div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap" style="padding:0">
+        <span>MIT. Fork de The Replica skill de Jake Schincariol.</span>
+        <span><a href="https://github.com/miguelabrador1414-commits/openreplica">github.com/miguelabrador1414-commits/openreplica</a></span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('copy').addEventListener('click', function () {
+      var text = document.getElementById('cmd').textContent;
+      navigator.clipboard.writeText(text).then(function () {
+        var b = document.getElementById('copy');
+        b.textContent = 'copiado';
+        setTimeout(function () { b.textContent = 'copiar'; }, 1500);
+      });
+    });
+  </script>
+</body>
+</html>
