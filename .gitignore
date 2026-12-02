@@ -17,3 +17,5 @@ build/
 node_modules/
 eval/results/
 replica/.cache/
+*.egg-info/
+traffic.log

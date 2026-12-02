@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openreplica"
+version = "1.0.0"
+description = "Rebuild any app's functionality clean-room with gated opencode skills and a dependency-free CLI."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Miguel" }]
+keywords = ["opencode", "agent-skills", "clean-room", "cli", "ai-agents"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://miguelabrador1414-commits.github.io/openreplica/"
+Repository = "https://github.com/miguelabrador1414-commits/openreplica"
+Changelog = "https://github.com/miguelabrador1414-commits/openreplica/blob/main/CHANGELOG.md"
+
+[project.scripts]
+replica = "replkit.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "tools" }
+
+[tool.setuptools.packages.find]
+where = ["tools"]
+
+[tool.setuptools.package-data]
+replkit = ["data/*.json"]
