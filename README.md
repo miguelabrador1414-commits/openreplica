@@ -16,6 +16,8 @@ OpenReplica is a fork of [The Replica skill](https://github.com/Jakeschincariol/
 by Jake Schincariol, rebuilt around a single `replica` CLI, explicit project
 state and deterministic quality gates.
 
+![OpenReplica terminal demo](docs/assets/demo.gif)
+
 ## Who is this for
 
 - **Solo builders and indie hackers** who want a working clone of a proven app
