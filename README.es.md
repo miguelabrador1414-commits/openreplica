@@ -1,16 +1,31 @@
 # OpenReplica
 
 [![tests](https://github.com/miguelabrador1414-commits/openreplica/actions/workflows/tests.yml/badge.svg)](https://github.com/miguelabrador1414-commits/openreplica/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
+[![opencode native](https://img.shields.io/badge/opencode-native-667eea.svg)](https://opencode.ai)
 
-Once skills nativas de opencode que reconstruyen la funcionalidad de una app
-con copia limpia, y después le dan nombre, marca y lanzamiento propios. Gratis,
-MIT, sin registro y sin claves de API para el pack.
+Reconstruye la funcionalidad de cualquier app desde cero con copia limpia, y
+después lánzala con tu propia marca. Once skills con puertas de calidad para
+[opencode](https://opencode.ai) cubren todo el flujo, desde el análisis inverso
+del objetivo hasta el despliegue. Gratis, MIT, sin registro y sin claves de API
+para el pack.
 
 [Read in English](README.md)
 
 OpenReplica es un fork de [The Replica skill](https://github.com/Jakeschincariol/replica-skill)
 de Jake Schincariol, reorganizado alrededor de un CLI único (`replica`), un
 estado de proyecto explícito y puertas de calidad deterministas.
+
+## Para quién es
+
+- **Creadores solos e indie hackers** que quieren un clon funcional de una app
+  probada para adaptarlo a un nicho, en vez de empezar de cero.
+- **Equipos que rescatan un producto abandonado** reconstruyendo su
+  funcionalidad a partir del comportamiento público, sin tocar el código ni los
+  recursos originales.
+- **Developers que aprenden arquitectura** mapeando funciones, flujos y sistema
+  de diseño de una app real, y reconstruyéndola fase por fase.
 
 ## Qué hace
 
@@ -44,6 +59,16 @@ privadas.
 El núcleo del CLI no tiene dependencias fuera de la librería estándar de Python.
 
 ## Instalación
+
+### En una línea
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/miguelabrador1414-commits/openreplica/main/scripts/get.sh | sh -s -- --global
+```
+
+Clona el repo en una carpeta temporal, ejecuta el instalador y limpia. Instala
+el CLI, el wrapper, las skills, los comandos y el agente. Después reinicia
+opencode.
 
 ### Global
 

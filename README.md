@@ -1,16 +1,29 @@
 # OpenReplica
 
 [![tests](https://github.com/miguelabrador1414-commits/openreplica/actions/workflows/tests.yml/badge.svg)](https://github.com/miguelabrador1414-commits/openreplica/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
+[![opencode native](https://img.shields.io/badge/opencode-native-667eea.svg)](https://opencode.ai)
 
-Eleven opencode-native skills that rebuild an app's functionality clean-room,
-then give the result its own name, brand and launch. Free, MIT, no signup, no
-API key required by the pack itself.
+Rebuild any app's functionality from scratch, clean-room, then launch it under
+your own brand. Eleven gated skills for [opencode](https://opencode.ai) carry
+the whole workflow, from reverse-engineering the target to deploy. Free, MIT,
+no signup, no API key required by the pack itself.
 
 [Leer en español](README.es.md)
 
 OpenReplica is a fork of [The Replica skill](https://github.com/Jakeschincariol/replica-skill)
 by Jake Schincariol, rebuilt around a single `replica` CLI, explicit project
 state and deterministic quality gates.
+
+## Who is this for
+
+- **Solo builders and indie hackers** who want a working clone of a proven app
+  to adapt to a niche, instead of starting from a blank page.
+- **Teams rescuing an abandoned product** by rebuilding its functionality from
+  public behaviour, without touching the original code or assets.
+- **Developers learning architecture** by mapping a real app's features, flows
+  and design system, then rebuilding them phase by phase.
 
 ## What it does
 
@@ -44,6 +57,16 @@ APIs.
 The core CLI has no runtime dependencies outside the Python standard library.
 
 ## Install
+
+### One line
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/miguelabrador1414-commits/openreplica/main/scripts/get.sh | sh -s -- --global
+```
+
+This clones the repo to a temporary folder, runs the installer, and cleans up.
+It installs the CLI, the wrapper, the skills, the commands and the agent. Then
+restart opencode.
 
 ### Global
 
