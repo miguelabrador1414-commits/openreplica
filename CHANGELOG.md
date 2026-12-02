@@ -13,6 +13,8 @@ follows Keep a Changelog and the project uses semantic versioning.
   commands.
 - Global and per-project installer.
 - Pipe-safe bootstrap `scripts/get.sh` for `curl | sh` installs.
+- PyPI package `openreplica`, published from GitHub Actions through Trusted
+  Publishing; `pip install openreplica` installs the CLI.
 - Spanish guides under `docs/es/`.
 - GitHub Actions test workflow.
 

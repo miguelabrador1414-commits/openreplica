@@ -3,6 +3,7 @@
 [![tests](https://github.com/miguelabrador1414-commits/openreplica/actions/workflows/tests.yml/badge.svg)](https://github.com/miguelabrador1414-commits/openreplica/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
+[![PyPI](https://img.shields.io/pypi/v/openreplica.svg)](https://pypi.org/project/openreplica/)
 [![opencode native](https://img.shields.io/badge/opencode-native-667eea.svg)](https://opencode.ai)
 
 Rebuild any app's functionality from scratch, clean-room, then launch it under
@@ -59,6 +60,17 @@ APIs.
 The core CLI has no runtime dependencies outside the Python standard library.
 
 ## Install
+
+### PyPI (CLI only)
+
+```bash
+pip install openreplica
+replica --version
+```
+
+This installs the `replica` CLI from [PyPI](https://pypi.org/project/openreplica/).
+It does not install the skills, commands or agent. Use the one-line installer
+below for the full pack.
 
 ### One line
 

@@ -3,6 +3,7 @@
 [![tests](https://github.com/miguelabrador1414-commits/openreplica/actions/workflows/tests.yml/badge.svg)](https://github.com/miguelabrador1414-commits/openreplica/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
+[![PyPI](https://img.shields.io/pypi/v/openreplica.svg)](https://pypi.org/project/openreplica/)
 [![opencode native](https://img.shields.io/badge/opencode-native-667eea.svg)](https://opencode.ai)
 
 Reconstruye la funcionalidad de cualquier app desde cero con copia limpia, y
@@ -61,6 +62,17 @@ privadas.
 El núcleo del CLI no tiene dependencias fuera de la librería estándar de Python.
 
 ## Instalación
+
+### PyPI (solo el CLI)
+
+```bash
+pip install openreplica
+replica --version
+```
+
+Esto instala el CLI `replica` desde [PyPI](https://pypi.org/project/openreplica/).
+No instala las skills, los comandos ni el agente. Para el pack completo usa el
+instalador en una línea de abajo.
 
 ### En una línea
 

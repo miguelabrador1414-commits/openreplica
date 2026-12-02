@@ -31,11 +31,17 @@
         <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT">
         <img src="https://img.shields.io/badge/python-3.8%2B-blue.svg" alt="Python 3.8+">
         <img src="https://img.shields.io/badge/opencode-native-667eea.svg" alt="opencode native">
+        <a href="https://pypi.org/project/openreplica/"><img src="https://img.shields.io/pypi/v/openreplica.svg" alt="PyPI"></a>
         <img src="https://img.shields.io/github/v/release/miguelabrador1414-commits/openreplica" alt="release">
       </div>
 
       <div class="install">
-        <div class="bar"><span>Instalación en una línea</span><button id="copy">copiar</button></div>
+        <div class="bar"><span>Solo el CLI, desde PyPI</span><button class="copy" data-target="cmd-pip">copiar</button></div>
+        <pre id="cmd-pip">pip install openreplica</pre>
+      </div>
+
+      <div class="install">
+        <div class="bar"><span>Pack completo en una línea</span><button class="copy" data-target="cmd">copiar</button></div>
         <pre id="cmd">curl -fsSL https://raw.githubusercontent.com/miguelabrador1414-commits/openreplica/main/scripts/get.sh | sh -s -- --global</pre>
       </div>
 
@@ -82,12 +88,14 @@
   </div>
 
   <script>
-    document.getElementById('copy').addEventListener('click', function () {
-      var text = document.getElementById('cmd').textContent;
-      navigator.clipboard.writeText(text).then(function () {
-        var b = document.getElementById('copy');
-        b.textContent = 'copiado';
-        setTimeout(function () { b.textContent = 'copiar'; }, 1500);
+    document.querySelectorAll('.copy').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var target = document.getElementById(btn.dataset.target);
+        navigator.clipboard.writeText(target.textContent).then(function () {
+          var old = btn.textContent;
+          btn.textContent = 'copiado';
+          setTimeout(function () { btn.textContent = old; }, 1500);
+        });
       });
     });
   </script>
