@@ -5,6 +5,7 @@
 [![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
 [![PyPI](https://img.shields.io/pypi/v/openreplica.svg)](https://pypi.org/project/openreplica/)
 [![opencode native](https://img.shields.io/badge/opencode-native-667eea.svg)](https://opencode.ai)
+[![skills.sh](https://skills.sh/b/miguelabrador1414-commits/openreplica)](https://skills.sh/miguelabrador1414-commits/openreplica)
 
 Reconstruye la funcionalidad de cualquier app desde cero con copia limpia, y
 después lánzala con tu propia marca. Once skills con puertas de calidad para
@@ -73,6 +74,15 @@ replica --version
 Esto instala el CLI `replica` desde [PyPI](https://pypi.org/project/openreplica/).
 No instala las skills, los comandos ni el agente. Para el pack completo usa el
 instalador en una línea de abajo.
+
+### CLI de skills
+
+```bash
+npx skills add miguelabrador1414-commits/openreplica
+```
+
+Esto instala las once skills con el CLI abierto
+[`skills`](https://skills.sh), para opencode y otros agentes compatibles.
 
 ### En una línea
 

@@ -5,6 +5,7 @@
 [![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
 [![PyPI](https://img.shields.io/pypi/v/openreplica.svg)](https://pypi.org/project/openreplica/)
 [![opencode native](https://img.shields.io/badge/opencode-native-667eea.svg)](https://opencode.ai)
+[![skills.sh](https://skills.sh/b/miguelabrador1414-commits/openreplica)](https://skills.sh/miguelabrador1414-commits/openreplica)
 
 Rebuild any app's functionality from scratch, clean-room, then launch it under
 your own brand. Eleven gated skills for [opencode](https://opencode.ai) carry
@@ -71,6 +72,15 @@ replica --version
 This installs the `replica` CLI from [PyPI](https://pypi.org/project/openreplica/).
 It does not install the skills, commands or agent. Use the one-line installer
 below for the full pack.
+
+### skills CLI
+
+```bash
+npx skills add miguelabrador1414-commits/openreplica
+```
+
+This installs the eleven skills through the open
+[`skills` CLI](https://skills.sh), for opencode and other supported agents.
 
 ### One line
 
